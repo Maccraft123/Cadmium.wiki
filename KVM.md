@@ -3,7 +3,7 @@ To have KVM on a device it is needed for SoC to support it and for boot firmware
 
 Qemu also does not support big.LITTLE, without a hack.
 
-This has worked for me:
+This has worked for me on duet:
 
 ```taskset -c 0-3 qemu-system-aarch64 -accel kvm -cpu cortex-a53```
 
